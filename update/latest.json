@@ -1,19 +1,19 @@
 {
-  "version": "0.1.2",
-  "notes": "메뉴 막대 앱 정보, 내려받기 사이트 연결, 구획 접힘·경고 띠 상태 기억, Esc로 팝업 닫기 등",
-  "pub_date": "2026-12-14T03:07:29Z",
+  "version": "0.1.3",
+  "notes": "폴더 추가 바로 가기: 저장소 목록 맨 아래 \"폴더 추가\" 줄과 ⌘O/Ctrl+O 단축키, 숨긴 저장소를 폴더 추가하면 숨김 해제, 고르기 창을 부른 창 위에 표시, 설정 창의 폴더 추가가 저장소와 스캔 폴더를 구분",
+  "pub_date": "2026-12-14T08:25:28Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzNQSnV1ZStndjZ5bWQvNWE0UkpNMW8ra1VjRUdncU4veDUvTmYrRGZjZjRkKzRRMVVxMkRpdm5EVmJmRms2Wk55UXdVYmJLR0hPdHAzOHZyaVU2YlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjE3NDU0CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjJfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMgpxWWZoK0dwellEWjcvLzlpV25La25WTm5EUVdubktJNDljTVVFWHlIUTlJbHM0R2R3eFJlV0dOZjZ3YkdpYitBczhpUDBTWVN2eTE2eG53eTcrUXFBQT09Cg==",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.2/Alpaca-for-Git_0.1.2_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDR3llQ2dkc0RoVDJ3bE4wQno4UFNqK0pUcXpwTXRUWVRDekxVZ09qZUJOekVHaUhJUlZvVForRXBBT29rWnh0Z1g4a1RqNnFRQ016eVQ1VUVvUnRMOEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM2NTA3CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjNfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMwpDSnE0V05pZHhEc2xmRlZoOXhUQ0gzbVE5dk1QZlZ0WjhqdHlMWTNlZWs0NDB1UFcxQlhCUFVYQTViVFBtM0RieU93aXZydlZTOUVFa3dZOHJ0eUpDUT09Cg==",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.3/Alpaca-for-Git_0.1.3_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzNQSnV1ZStndjZ5bWQvNWE0UkpNMW8ra1VjRUdncU4veDUvTmYrRGZjZjRkKzRRMVVxMkRpdm5EVmJmRms2Wk55UXdVYmJLR0hPdHAzOHZyaVU2YlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjE3NDU0CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjJfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMgpxWWZoK0dwellEWjcvLzlpV25La25WTm5EUVdubktJNDljTVVFWHlIUTlJbHM0R2R3eFJlV0dOZjZ3YkdpYitBczhpUDBTWVN2eTE2eG53eTcrUXFBQT09Cg==",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.2/Alpaca-for-Git_0.1.2_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDR3llQ2dkc0RoVDJ3bE4wQno4UFNqK0pUcXpwTXRUWVRDekxVZ09qZUJOekVHaUhJUlZvVForRXBBT29rWnh0Z1g4a1RqNnFRQ016eVQ1VUVvUnRMOEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM2NTA3CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjNfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMwpDSnE0V05pZHhEc2xmRlZoOXhUQ0gzbVE5dk1QZlZ0WjhqdHlMWTNlZWs0NDB1UFcxQlhCUFVYQTViVFBtM0RieU93aXZydlZTOUVFa3dZOHJ0eUpDUT09Cg==",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.3/Alpaca-for-Git_0.1.3_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzdnRHY5VUtWdmVtcFpFcGM1TGFPTXd6dGxVOTFFT1dsU281M1UxR3o3R1V6Z2FuVDRuZ0pzcGoyNjhkOUc3Z21veEprZHZCd2dlZ2hpelNDWjVJTHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjE3NjQ5CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yClpFZDJCM2pqdnJybFhmZS90TGFHV1g5eEFxYlAreEM5WFVDMU1DaHlxNFp4ZnpPbmdDMFg3U2RZR09xbTg3Y1ZrSFlCcU0yOFl5a2tlVk14aDJhSUFBPT0K",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.2/Alpaca-for-Git_0.1.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzRWdHZLWHhmRUxkVkRJcmZHcGF6UTFlMzZFQXJVa1FsWHh0OWk4WXZFQ1hkc2FZckhWUHk5ZjBnWXdYV0Y1M2lGcHlYK3ZqaWlxeE5COUhYZzZFb0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM2NzI4CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zCjNCNlR2OXE0TDFYd1YyUGMxc2RzVGtsU2RjdkwrWHJZYkdvd0VvM2VzSEM3R0JCdVNnZzdsVzRvL0I4UkxqQVpiM1NJVDJ2Yk96cUliblJicHdrTURBPT0K",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.3/Alpaca-for-Git_0.1.3_x64-setup.exe"
     }
   }
 }
