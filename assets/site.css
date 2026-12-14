@@ -1,0 +1,162 @@
+/* 내려받기 사이트. 색과 치수는 루트 DESIGN.md의 "색"과 "내려받기 사이트"를 따른다. */
+@font-face{font-family:"Pretendard";font-weight:400;font-display:swap;src:url(/assets/fonts/Pretendard-Regular.subset.woff2) format("woff2")}
+@font-face{font-family:"Pretendard";font-weight:500;font-display:swap;src:url(/assets/fonts/Pretendard-Medium.subset.woff2) format("woff2")}
+@font-face{font-family:"Pretendard";font-weight:600;font-display:swap;src:url(/assets/fonts/Pretendard-SemiBold.subset.woff2) format("woff2")}
+@font-face{font-family:"Pretendard";font-weight:700;font-display:swap;src:url(/assets/fonts/Pretendard-Bold.subset.woff2) format("woff2")}
+
+:root{color-scheme:dark light;
+  --bg:#2B2D30;--isle:#1E1F22;--field:#2B2D30;--line:#393B40;--sel:#393B40;
+  --tx:#DFE1E5;--tx2:#A4A9B3;--tx3:#868A91;--lk:#6B9BFA;--pri:#3574F0;--warn:#DB5C5C;--warnt:#E0666A;--ring:#6B9BFA;
+  --win:#0F4C8A;--wintx:#FFFFFF}
+@media (prefers-color-scheme:light){:root{
+  --bg:#E3E5EA;--isle:#F7F8FA;--field:#ECEEF2;--line:#DADDE3;--sel:#E3E6EC;
+  --tx:#1E1F22;--tx2:#565A64;--tx3:#6C707A;--lk:#2F5FD0;--warn:#C7372F;--warnt:#C7372F;--ring:#2F5FD0}}
+
+/* 언어: 한 주소에 두 언어를 함께 싣고 html의 lang으로 한쪽만 보인다. */
+html[lang="ko"] [lang="en"],html[lang="en"] [lang="ko"]{display:none!important}
+/* 언어를 정하기 전에는 본문을 숨겨 다른 언어가 잠깐 보이지 않게 한다(boot.js). */
+html.js:not(.ready) body{visibility:hidden}
+html[lang="ko"] [data-switch="ko"],html[lang="en"] [data-switch="en"]{display:none!important}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--tx);line-height:1.55;letter-spacing:-.01em;font-size:16px;
+  font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  display:flex;flex-direction:column;min-height:100vh}
+main,.hd,.ft{width:100%;max-width:75rem;margin:0 auto;padding-left:3rem;padding-right:3rem}
+main{flex:1}
+svg{display:block}
+a{color:var(--lk);text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline}
+a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:2px solid var(--ring);outline-offset:2px;border-radius:.25rem}
+p{margin:0}
+.dim{color:var(--tx2)}
+.mono{font-family:ui-monospace,"SF Mono","Cascadia Mono",Menlo,Consolas,monospace;letter-spacing:0}
+
+/* 머리 */
+.hd{display:flex;align-items:center;gap:.6rem;min-height:4.5rem}
+.brand{display:flex;align-items:center;gap:.6rem;color:var(--tx);font-weight:700;font-size:1.05rem}
+.brand:hover{text-decoration:none}
+.hd nav{margin-left:auto;display:flex;gap:1.6rem;align-items:center}
+.hd nav a{color:var(--tx2);font-weight:500}
+.hd nav a[aria-current="page"]{color:var(--tx)}
+.hd nav .lang{display:flex;align-items:center;gap:.35rem}
+.hd nav .lang svg{width:1.05rem;height:1.05rem}
+
+/* 첫 화면 */
+.hero{text-align:center;padding:2.2rem 0 2rem}
+.hero-icon{width:6.5rem;height:6.5rem;margin:0 auto 1.2rem}
+.hero h1{margin:0;font-size:2.6rem;line-height:1.2;font-weight:700;letter-spacing:-.025em}
+.hero .lead{margin-top:.6rem;font-size:1.25rem;font-weight:500}
+.hero .sub{margin-top:.3rem;color:var(--tx2)}
+.hero .ver{margin-top:.9rem;color:var(--tx3);font-size:.9rem}
+.hero .why{margin:1.2rem auto 0;max-width:44rem;color:var(--tx2)}
+
+/* 섬(카드) */
+.isle{background:var(--isle);border-radius:.625rem;padding:1.6rem 1.8rem}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.375rem}
+.two>*,.net>div{min-width:0}
+.isle h2{margin:0;font-size:1.35rem;font-weight:700}
+.isle h3{margin:0 0 .6rem;font-size:1rem;font-weight:700}
+.btn{display:flex;align-items:center;justify-content:center;gap:.5rem;height:3rem;padding:0 1.6rem;border-radius:.375rem;font-weight:600;font-size:1.05rem;white-space:nowrap;
+  background:var(--field);color:var(--tx);border:1px solid var(--line)}
+.btn:hover{text-decoration:none;border-color:var(--tx3)}
+.btn svg{width:1.15rem;height:1.15rem}
+.card .btn{width:100%;margin:1.1rem 0 .4rem}
+/* 방문자의 OS 단추가 주 버튼이다. OS를 알 수 없으면 두 단추 모두 보통 단추다. */
+html[data-os="mac"] #dl-mac,html[data-os="win"] #dl-win{background:var(--pri);color:#fff;border-color:var(--pri)}
+html[data-os="mac"] #dl-mac:hover,html[data-os="win"] #dl-win:hover{border-color:var(--pri);filter:brightness(1.08)}
+.file{color:var(--tx3);font-size:.85rem;text-align:center}
+.size:not(:empty)::before{content:" · "}
+.card hr{border:0;border-top:1px solid var(--line);margin:1.4rem 0 1.2rem}
+
+/* 번호 단계 */
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;counter-reset:s}
+ol.steps>li{display:grid;grid-template-columns:1.7rem 1fr;gap:.2rem .6rem;counter-increment:s}
+ol.steps>li::before{content:counter(s);width:1.7rem;height:1.7rem;border-radius:50%;background:var(--sel);color:var(--tx);display:grid;place-items:center;font-size:.85rem;font-weight:700;margin-top:.1rem}
+ol.steps>li>.pic{grid-column:2}
+.k{display:inline-block;padding:0 .45rem;border-radius:.3rem;background:var(--field);border:1px solid var(--line);font-weight:600;font-size:.92em;line-height:1.5;white-space:nowrap}
+.path{font-weight:600}
+
+/* 단계 그림: OS 화면을 줄여 그린 것. 그 OS의 색을 흉내 내고, 누를 단추에만 링크 색 고리를 친다. */
+.pic{margin:.4rem 0 .3rem;border-radius:.5rem;overflow:hidden;border:1px solid var(--line);font-size:.8rem}
+.mac{display:grid;grid-template-columns:9em 1fr;background:var(--isle);min-height:11em}
+@media (prefers-color-scheme:light){.mac{background:#fff}}
+.mac .sb{background:var(--sel);padding:.8em .6em;display:grid;gap:.35em;align-content:start;color:var(--tx2)}
+.mac .sb i{display:block;height:.6em;border-radius:.3em;background:var(--line)}
+.mac .sb b{font-weight:600;color:var(--tx);background:var(--line);border-radius:.3em;padding:.1em .4em}
+.mac .pn{padding:.9em 1.1em}
+.mac .pn h4{margin:0 0 .5em;font-size:1em}
+.mac .pn p{margin:0 0 .7em;color:var(--tx2)}
+.mac .pn .row{display:flex;align-items:center;justify-content:space-between;gap:1em;border-top:1px solid var(--line);padding-top:.7em}
+.osb{display:inline-block;padding:.25em .9em;border-radius:.4em;background:var(--field);border:1px solid var(--line);font-weight:600;white-space:nowrap}
+.osb.hit{box-shadow:0 0 0 .2em var(--ring)}
+.ss{background:var(--win);color:var(--wintx);padding:1em 1.2em;min-height:11em;display:flex;flex-direction:column}
+.ss h4{margin:0 0 .4em;font-size:1.35em;font-weight:500}
+.ss p{margin:0 0 .4em;opacity:.92}
+.ss u{text-underline-offset:.15em}
+.ss .row{margin-top:auto;display:flex;justify-content:flex-end;gap:.6em}
+.ss .osb{background:transparent;border-color:#fff;color:#fff}
+
+/* Smart App Control 안내 띠 */
+.sac{margin-top:1.2rem;display:grid;grid-template-columns:1.3rem 1fr;gap:.6rem;align-items:start;
+  background:color-mix(in srgb,var(--warn) 14%,transparent);border-radius:.625rem;padding:.9rem 1rem}
+.sac svg{width:1.3rem;height:1.3rem;margin-top:.1rem;color:var(--warnt)}
+.sac b{font-weight:600}
+.sac .dim{margin-top:.25rem;font-size:.92rem}
+
+/* 연결과 제보 */
+.net{margin-top:.375rem;display:flex;align-items:flex-start;gap:.8rem}
+.net>svg{flex:none;width:1.4rem;height:1.4rem;color:var(--tx2);margin-top:.1rem}
+.net p+p{margin-top:.25rem}
+.net p+p:not(.dim)+p{margin-top:.25rem}
+
+/* 꼬리말 */
+.ft{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;padding-top:2rem;padding-bottom:2.5rem;color:var(--tx3);font-size:.88rem}
+.ft .links{display:flex;gap:1.4rem;flex-wrap:wrap}
+.ft a{color:var(--tx2);font-weight:500}
+
+/* 글 페이지(사용 조건·오픈소스 고지) */
+.doc{max-width:46rem;margin:1rem auto 0;padding:2.4rem 3rem}
+.doc h1{margin:0;font-size:2rem;font-weight:700;letter-spacing:-.02em}
+.doc .eff{margin:.4rem 0 1.4rem;color:var(--tx3);font-size:.9rem}
+.doc h2{font-size:1.15rem;margin:1.7rem 0 .4rem}
+.doc p,.doc ul{margin:0 0 .6rem}
+.doc ul{padding-left:1.3rem}
+.doc li{margin:.25rem 0}
+.doc .intro{color:var(--tx2)}
+
+/* 오픈소스 고지: 구성 요소별 접힘 */
+.acc{margin-top:1.4rem;border-top:1px solid var(--line)}
+.acc details{border-bottom:1px solid var(--line)}
+.acc summary{display:grid;grid-template-columns:1.1rem minmax(7rem,1fr) auto minmax(0,max-content);gap:.7rem;align-items:center;padding:.7rem .2rem;cursor:pointer;list-style:none}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary svg{width:1.1rem;height:1.1rem;color:var(--tx2);transition:transform .12s}
+.acc details[open] summary svg{transform:rotate(90deg)}
+.acc summary b{font-weight:600;overflow-wrap:anywhere}
+.acc .v{color:var(--tx3);font-size:.88rem}
+.acc .tag{font-size:.8rem;font-weight:600;color:var(--tx2);border:1px solid var(--line);border-radius:.4rem;padding:0 .5rem;text-align:right;max-width:20rem;overflow-wrap:anywhere}
+.acc .body{padding:0 0 1rem 1.8rem}
+.acc .body p{margin:0 0 .5rem;color:var(--tx2);font-size:.9rem}
+.acc .body pre{margin:0 0 .6rem;padding:.8rem 1rem;border:1px solid var(--line);border-radius:.4rem;background:var(--bg);color:var(--tx2);
+  font-size:.78rem;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere;max-height:14rem;overflow:auto}
+.acc-msg{margin-top:1.4rem;color:var(--tx2)}
+
+/* 좁은 화면 */
+@media (max-width:700px){
+  main,.hd,.ft{padding-left:1rem;padding-right:1rem}
+  .hd nav>a:not(.lang){display:none}
+  .hero{padding:1.2rem 0 1.4rem}
+  .hero-icon{width:4.5rem;height:4.5rem}
+  .hero h1{font-size:1.9rem}
+  .hero .lead{font-size:1.08rem}
+  .two{grid-template-columns:minmax(0,1fr)}
+  .btn{white-space:normal;text-align:center;height:auto;min-height:3rem;padding:.5rem 1rem}
+  .isle{padding:1.2rem 1.1rem}
+  .doc{padding:1.6rem 1.2rem}
+  .mac{grid-template-columns:5em 1fr}
+  .acc summary{grid-template-columns:1.1rem minmax(5rem,1fr) minmax(0,max-content)}
+  .acc summary .v{display:none}
+  .acc .tag{max-width:11rem}
+}
+@media (prefers-reduced-motion:reduce){.acc summary svg{transition:none}}

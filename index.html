@@ -1,3 +1,124 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Alpaca for Git</title></head>
-<body><h1>Alpaca for Git</h1><p>Coming soon.</p></body></html>
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alpaca for Git</title>
+<meta name="description" content="메뉴 막대와 트레이에서 바로 보는 git 그래프 · Your git graph, right in the menu bar and tray">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/boot.js"></script>
+<script type="module" src="/assets/site.js"></script>
+</head>
+<body data-page="home">
+<header class="hd">
+  <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="34" height="34"><b>Alpaca for Git</b></a>
+  <nav aria-label="Site">
+    <a class="nl" href="/terms/"><span lang="ko">사용 조건</span><span lang="en">Terms of Use</span></a>
+    <a class="nl" href="/notices/"><span lang="ko">오픈소스 고지</span><span lang="en">Open source notices</span></a>
+    <a class="nl" href="https://oracle.codeliners.cc/form/alpaca-for-git" rel="noopener"><span lang="ko">의견 보내기</span><span lang="en">Send feedback</span></a>
+    <a class="lang" href="?lang=en" hreflang="en" data-switch="en"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons.svg#globe"/></svg>English</a>
+    <a class="lang" href="?lang=ko" hreflang="ko" data-switch="ko"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons.svg#globe"/></svg>한국어</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <img class="hero-icon" src="/assets/icon.svg" alt="" width="104" height="104">
+  <h1>Alpaca for Git</h1>
+  <p class="lead" lang="ko">메뉴 막대와 트레이에서 바로 보는 git 그래프</p>
+  <p class="lead" lang="en">Your git graph, right in the menu bar and tray</p>
+  <p class="sub" lang="ko">아이콘을 누르고 저장소를 고르면 커밋 그래프가 열립니다. macOS와 Windows에서 무료로 쓸 수 있습니다.</p>
+  <p class="sub" lang="en">Click the icon, pick a repository, and its commit graph opens. Free on macOS and Windows.</p>
+  <p class="ver" id="version-line" hidden></p>
+  <p class="why" lang="ko">Alpaca for Git은 무료 앱이라 유료 개발자 서명이 없습니다. 그래서 처음 열 때 OS가 한 번 경고합니다. 아래 단계대로 한 번 허용하면 다음부터는 바로 열립니다.</p>
+  <p class="why" lang="en">Alpaca for Git is free and has no paid developer signature, so your OS warns you the first time you open it. Allow it once with the steps below, and it opens normally after that.</p>
+</section>
+
+<div class="two">
+  <section class="isle card" aria-labelledby="os-mac">
+    <h2 id="os-mac">macOS</h2>
+    <a class="btn" id="dl-mac" href="https://github.com/code1iners/alpaca-for-git-releases/releases/latest" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons.svg#down"/></svg>
+      <span lang="ko">macOS용 내려받기</span><span lang="en">Download for macOS</span>
+    </a>
+    <p class="file"><span lang="ko">Apple 실리콘·Intel 공용 .dmg</span><span lang="en">Apple silicon and Intel .dmg</span><span class="size" id="size-mac"></span></p>
+    <hr>
+    <h3><span lang="ko">처음 열 때</span><span lang="en">Opening it the first time</span></h3>
+    <ol class="steps" lang="ko">
+      <li><span>받은 .dmg를 열고 Alpaca for Git을 응용 프로그램 폴더로 끌어 놓습니다.</span></li>
+      <li><span>앱을 엽니다. 열 수 없다는 경고가 뜨면 <span class="k">완료</span>를 누릅니다.</span></li>
+      <li><span><span class="path">시스템 설정 › 개인정보 보호 및 보안</span>에서 아래로 내려 <span class="k">그래도 열기</span>를 누릅니다.</span>
+        <div class="pic" aria-hidden="true"><div class="mac"><div class="sb"><i></i><i></i><b>개인정보 보호 및 보안</b><i></i><i></i></div>
+          <div class="pn"><h4>보안</h4><p>“Alpaca for Git”이(가) 확인되지 않은 개발자의 앱이라 사용이 차단되었습니다.</p>
+          <div class="row"><span></span><span class="osb hit">그래도 열기</span></div></div></div></div></li>
+      <li><span><span class="k">열기</span>를 누르고 Mac 암호를 입력합니다. 메뉴 막대에 아이콘이 나타납니다.</span></li>
+    </ol>
+    <ol class="steps" lang="en">
+      <li><span>Open the .dmg and drag Alpaca for Git into Applications.</span></li>
+      <li><span>Open the app. When macOS says it can’t open it, click <span class="k">Done</span>.</span></li>
+      <li><span>Go to <span class="path">System Settings › Privacy &amp; Security</span>, scroll down, and click <span class="k">Open Anyway</span>.</span>
+        <div class="pic" aria-hidden="true"><div class="mac"><div class="sb"><i></i><i></i><b>Privacy &amp; Security</b><i></i><i></i></div>
+          <div class="pn"><h4>Security</h4><p>“Alpaca for Git” was blocked because it’s from an unidentified developer.</p>
+          <div class="row"><span></span><span class="osb hit">Open Anyway</span></div></div></div></div></li>
+      <li><span>Click <span class="k">Open</span> and enter your Mac password. The icon appears in the menu bar.</span></li>
+    </ol>
+  </section>
+
+  <section class="isle card" aria-labelledby="os-win">
+    <h2 id="os-win">Windows</h2>
+    <a class="btn" id="dl-win" href="https://github.com/code1iners/alpaca-for-git-releases/releases/latest" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons.svg#down"/></svg>
+      <span lang="ko">Windows용 내려받기</span><span lang="en">Download for Windows</span>
+    </a>
+    <p class="file"><span lang="ko">64비트 설치 파일 .exe</span><span lang="en">64-bit installer .exe</span><span class="size" id="size-win"></span></p>
+    <hr>
+    <h3><span lang="ko">처음 열 때</span><span lang="en">Opening it the first time</span></h3>
+    <ol class="steps" lang="ko">
+      <li><span>받은 설치 파일을 엽니다. 관리자 권한은 필요 없습니다.</span></li>
+      <li><span>“Windows의 PC 보호” 창이 뜨면 <span class="k">추가 정보</span>를 누른 뒤 <span class="k">실행</span>을 누릅니다.</span>
+        <div class="pic" aria-hidden="true"><div class="ss"><h4>Windows의 PC 보호</h4><p>Microsoft Defender SmartScreen이 인식할 수 없는 앱의 시작을 차단했습니다.</p>
+          <p><u>추가 정보</u></p><div class="row"><span class="osb hit">실행</span><span class="osb">실행 안 함</span></div></div></div></li>
+      <li><span>설치가 끝나면 작업 표시줄의 트레이에 아이콘이 나타납니다. 보이지 않으면 <span class="k">^</span>를 눌러 숨겨진 아이콘을 엽니다.</span></li>
+    </ol>
+    <ol class="steps" lang="en">
+      <li><span>Open the installer you downloaded. You don’t need administrator rights.</span></li>
+      <li><span>If “Windows protected your PC” appears, click <span class="k">More info</span>, then <span class="k">Run anyway</span>.</span>
+        <div class="pic" aria-hidden="true"><div class="ss"><h4>Windows protected your PC</h4><p>Microsoft Defender SmartScreen prevented an unrecognized app from starting.</p>
+          <p><u>More info</u></p><div class="row"><span class="osb hit">Run anyway</span><span class="osb">Don’t run</span></div></div></div></li>
+      <li><span>When setup finishes, the icon appears in the taskbar tray. If you don’t see it, click <span class="k">^</span> to show hidden icons.</span></li>
+    </ol>
+    <div class="sac">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons.svg#warn"/></svg>
+      <div>
+        <p lang="ko"><b>Smart App Control이 켜진 PC에는 설치할 수 없습니다.</b></p>
+        <p lang="en"><b>It can’t be installed on a PC with Smart App Control turned on.</b></p>
+        <p class="dim" lang="ko">서명 없는 앱이라 Smart App Control이 실행을 막습니다. 켜져 있는지는 Windows 보안 › 앱 및 브라우저 컨트롤에서 볼 수 있습니다.</p>
+        <p class="dim" lang="en">Smart App Control blocks unsigned apps. Check whether it’s on in Windows Security › App &amp; browser control.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<section class="isle net">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons.svg#globe"/></svg>
+  <div>
+    <p lang="ko">앱은 업데이트 확인과 받기, GitHub 아바타 받기, 저장소의 받아 오기·당겨 오기에만 인터넷을 씁니다. 사용 통계와 오류 보고는 보내지 않습니다.</p>
+    <p lang="en">The app uses the internet only to check for and download updates, load GitHub avatars, and fetch or pull your repositories. It sends no usage statistics or error reports.</p>
+    <p class="dim" lang="ko">문제를 찾았거나 바라는 점이 있으면 <a href="https://oracle.codeliners.cc/form/alpaca-for-git" rel="noopener">의견 보내기</a>로 알려 주세요.</p>
+    <p class="dim" lang="en">Found a problem or have an idea? <a href="https://oracle.codeliners.cc/form/alpaca-for-git" rel="noopener">Send feedback</a>.</p>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <span>Alpaca for Git<span class="ft-ver"></span></span>
+  <span class="links">
+    <a href="/terms/"><span lang="ko">사용 조건</span><span lang="en">Terms of Use</span></a>
+    <a href="/notices/"><span lang="ko">오픈소스 고지</span><span lang="en">Open source notices</span></a>
+    <a href="https://oracle.codeliners.cc/form/alpaca-for-git" rel="noopener"><span lang="ko">의견 보내기</span><span lang="en">Send feedback</span></a>
+  </span>
+</footer>
+</body>
+</html>
