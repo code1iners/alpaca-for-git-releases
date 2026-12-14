@@ -1,19 +1,19 @@
 {
-  "version": "0.1.1",
-  "notes": "Alpaca for Git 0.1.1",
-  "pub_date": "2026-12-14T01:38:21Z",
+  "version": "0.1.2",
+  "notes": "메뉴 막대 앱 정보, 내려받기 사이트 연결, 구획 접힘·경고 띠 상태 기억, Esc로 팝업 닫기 등",
+  "pub_date": "2026-12-14T03:07:29Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzE5OTZqSGI3bnlpNHRMOHdlV05zVkRrczltRGYySWZRN2dZUWJKVm9NcFdwTElOdThuQldRR1E3dHovOFpXL1RURERMSmJGeEhUcWM5akg5MUdMUkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjEyMTk3CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjFfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMQpmYVN0OGkvNE9abWRPc3RlY1VHT29seDVOcDExK1J6djJsMDBOTVVOeS96Sm9WUUxCdjlKZ3lmNTh3b3c0eVhoWlNOc1dIS1JqVWdnVFpTV1h3MFdCQT09Cg==",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.1/Alpaca-for-Git_0.1.1_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzNQSnV1ZStndjZ5bWQvNWE0UkpNMW8ra1VjRUdncU4veDUvTmYrRGZjZjRkKzRRMVVxMkRpdm5EVmJmRms2Wk55UXdVYmJLR0hPdHAzOHZyaVU2YlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjE3NDU0CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjJfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMgpxWWZoK0dwellEWjcvLzlpV25La25WTm5EUVdubktJNDljTVVFWHlIUTlJbHM0R2R3eFJlV0dOZjZ3YkdpYitBczhpUDBTWVN2eTE2eG53eTcrUXFBQT09Cg==",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.2/Alpaca-for-Git_0.1.2_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzE5OTZqSGI3bnlpNHRMOHdlV05zVkRrczltRGYySWZRN2dZUWJKVm9NcFdwTElOdThuQldRR1E3dHovOFpXL1RURERMSmJGeEhUcWM5akg5MUdMUkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjEyMTk3CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjFfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMQpmYVN0OGkvNE9abWRPc3RlY1VHT29seDVOcDExK1J6djJsMDBOTVVOeS96Sm9WUUxCdjlKZ3lmNTh3b3c0eVhoWlNOc1dIS1JqVWdnVFpTV1h3MFdCQT09Cg==",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.1/Alpaca-for-Git_0.1.1_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzNQSnV1ZStndjZ5bWQvNWE0UkpNMW8ra1VjRUdncU4veDUvTmYrRGZjZjRkKzRRMVVxMkRpdm5EVmJmRms2Wk55UXdVYmJLR0hPdHAzOHZyaVU2YlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjE3NDU0CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjJfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMgpxWWZoK0dwellEWjcvLzlpV25La25WTm5EUVdubktJNDljTVVFWHlIUTlJbHM0R2R3eFJlV0dOZjZ3YkdpYitBczhpUDBTWVN2eTE2eG53eTcrUXFBQT09Cg==",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.2/Alpaca-for-Git_0.1.2_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzhQdXdHcmNya0JKWmpmdU51ZUp1NWVZZSttYWF6dUZOeXZ5enpSb2hYZU1VZnZFWkxDajNjTXRia1VhanRSb1pIc2tiQjNvcDZRQmRQSWdGMUJhSHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjEyMzAxCWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xCkVDdjJFVGZGdDY4SFJFSWVOWnNLdFY3c3BOeHg5ZjFyZzRPY3I0VlMvTm1BR2hJMlZueVI1Ujd4LzRzWm8ySG16bEFmSzJoK3IwTXJJVnVDRGhHYkNBPT0K",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.1/Alpaca-for-Git_0.1.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzdnRHY5VUtWdmVtcFpFcGM1TGFPTXd6dGxVOTFFT1dsU281M1UxR3o3R1V6Z2FuVDRuZ0pzcGoyNjhkOUc3Z21veEprZHZCd2dlZ2hpelNDWjVJTHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjE3NjQ5CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yClpFZDJCM2pqdnJybFhmZS90TGFHV1g5eEFxYlAreEM5WFVDMU1DaHlxNFp4ZnpPbmdDMFg3U2RZR09xbTg3Y1ZrSFlCcU0yOFl5a2tlVk14aDJhSUFBPT0K",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.2/Alpaca-for-Git_0.1.2_x64-setup.exe"
     }
   }
 }
