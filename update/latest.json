@@ -1,19 +1,19 @@
 {
-  "version": "0.1.4",
-  "notes": "저장소 목록 섬의 폭을 경계를 끌어 바꿀 수 있어요(140~400px, 설정에 기억).",
-  "pub_date": "2026-12-15T04:40:22Z",
+  "version": "0.1.5",
+  "notes": "팝업과 설정 창에서 폴더를 여러 개 한 번에 추가할 수 있어요. 일부가 실패하면 알림의 자세히로 실패 목록을 볼 수 있어요.",
+  "pub_date": "2026-12-15T06:13:35Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzJ0U3hHQ1hHdStWTnJ6Z3djeWJBZ3YweFp4RU44S1F4SFRLYzFYaGYwRUsvOXRDY1RUZ0Fqdzg3NkN3dUVCbXpBS3hGWllMakhDQldpTUtnZUx1ZVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA5NDgyCWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjRfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNApwL0FwaW1CaVZJdzBtaVY4S1BjbEtsUi90eDYzbm04STYxM3FxQ0U2TlBTblE2ZHNkV0pOcHdRR2graCt0WGRsdDFGanl5aDY3YnJ0d2ExM2tmTWtDQT09Cg==",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.4/Alpaca-for-Git_0.1.4_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzlCSVBJblArcDhXcFdGTFEwOTlFKzRCbVZmc3Jhb3dsQmduczlPd1dTeEFjUkFDY0F2QkpnSE43eVRDZEZzM0dBUmYxdmlPL1dMSGRGVVFFbkpML1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzE1MDU2CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjVfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNQo5eFVJNm85dTdBY0VQeGxHZitXMkwwZ01mV0ZuVWJrUHlpMUN6RFByS1dJVDdhNkdCdno3d1JmY0F2aklqaVprWnFWVjIwK2hLNHpteXJYcHpLbTRDUT09Cg==",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.5/Alpaca-for-Git_0.1.5_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzJ0U3hHQ1hHdStWTnJ6Z3djeWJBZ3YweFp4RU44S1F4SFRLYzFYaGYwRUsvOXRDY1RUZ0Fqdzg3NkN3dUVCbXpBS3hGWllMakhDQldpTUtnZUx1ZVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA5NDgyCWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjRfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNApwL0FwaW1CaVZJdzBtaVY4S1BjbEtsUi90eDYzbm04STYxM3FxQ0U2TlBTblE2ZHNkV0pOcHdRR2graCt0WGRsdDFGanl5aDY3YnJ0d2ExM2tmTWtDQT09Cg==",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.4/Alpaca-for-Git_0.1.4_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzlCSVBJblArcDhXcFdGTFEwOTlFKzRCbVZmc3Jhb3dsQmduczlPd1dTeEFjUkFDY0F2QkpnSE43eVRDZEZzM0dBUmYxdmlPL1dMSGRGVVFFbkpML1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzE1MDU2CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjVfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNQo5eFVJNm85dTdBY0VQeGxHZitXMkwwZ01mV0ZuVWJrUHlpMUN6RFByS1dJVDdhNkdCdno3d1JmY0F2aklqaVprWnFWVjIwK2hLNHpteXJYcHpLbTRDUT09Cg==",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.5/Alpaca-for-Git_0.1.5_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzJIb08zQmJSb0ZtdnNjQ2N6Q09aQnBlQXdWOEZKSHJwMzM0bEdKVTJXSFpCK25pUWRnaUJSVmlrMnVmUFZjTEc5L3RxQm40TVNhT3NPWGNJL3BETkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA5NjIyCWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS40ClZUV0NjbXNET0t4S3k1ZHI3cTJVRU9lVkVWeU5EcHF6QkJBNGhCcjdWcklQRmxzRWE2a2tpOTlRb1VTRXBxbXlVcDJhY2loYUo3Uzg2UXFVK1Y4NEFRPT0K",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.4/Alpaca-for-Git_0.1.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzFnUEYrcFRCN0pMNUlaQzVITmNmYW9RK0RhWEM3blhVQ21sNjMvOTluK3NpTml4SjhVUkxPS204Q2xNam9taUYyQk9ZRU9mU01ZVSt0VWxYM0U5d1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzE1MjE0CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS41CkYxUVgxdWRERU5kRUpYSmZlN0tGVFVUWi9VQlJyaHVqNkJaV0crdXhtMTFQOHdLb21oV1dhS3dYeEZPejNKQUZIUHdLeGlMMEd1RUJSREE3aGsvaEJ3PT0K",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.5/Alpaca-for-Git_0.1.5_x64-setup.exe"
     }
   }
 }
