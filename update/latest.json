@@ -1,19 +1,19 @@
 {
-  "version": "0.1.9",
-  "notes": "파일 탐색: 저장소의 폴더와 파일을 앱에서 바로 읽기, 이름 색, 파일 찾기, 이미지·설정 파일·마크다운 보기, 오른쪽 클릭 메뉴, worktree 바꾸기, 보던 자리 복원",
-  "pub_date": "2026-12-17T00:08:21Z",
+  "version": "0.1.10",
+  "notes": "위 막대 아이콘 버튼에 마우스를 올리면 버튼 이름을 툴팁으로 보여 줍니다",
+  "pub_date": "2026-12-17T02:32:35Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzZPaUZIMTIzTWRHYnNxR3dhT04xdVVubS8wTkpaSHhMNWt1dE9OQUxwei9tTjVDU3NzVVlFUEJGbDBkWlJPSnVWYVBEdC9SUW9FK3RxZVVML2ZzYndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY1OTkwCWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjlfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuOQowY1ZqVFprOG54a1gyU3ljbkdGdUFOTG9wMmtISXFVY1h5clp0VTFjUTlmZ2dHYXZNdmkxUllGRktXN2cxelpLZ0dkMlRZRVN3MjR1TUdqbnFCR0hBdz09Cg==",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.9/Alpaca-for-Git_0.1.9_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzMzK1VjS29HUXRHbFNJeWM0N1NTcHVxT3VNelg1eDY5andtOTBPQXVkaXdyVDNvWUQ0QVQyRWhvckFSTHVpOVdlaFhTVVIwNmJwNW1ZUXZzTkdQb1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDc0NjI5CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjEwX3VuaXZlcnNhbC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEwCmZpajcwbkc0TzVHRFlXQ2ppVnlDNWNzYkNGRTZkK0pNQTYyb3QyUndFeUhvNHl2U2NQSUpFRTQ2RnNzVTd5RE42d1RJc2dDZFl3VnRNRExJT2VLQ0RBPT0K",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.10/Alpaca-for-Git_0.1.10_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzZPaUZIMTIzTWRHYnNxR3dhT04xdVVubS8wTkpaSHhMNWt1dE9OQUxwei9tTjVDU3NzVVlFUEJGbDBkWlJPSnVWYVBEdC9SUW9FK3RxZVVML2ZzYndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY1OTkwCWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjlfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuOQowY1ZqVFprOG54a1gyU3ljbkdGdUFOTG9wMmtISXFVY1h5clp0VTFjUTlmZ2dHYXZNdmkxUllGRktXN2cxelpLZ0dkMlRZRVN3MjR1TUdqbnFCR0hBdz09Cg==",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.9/Alpaca-for-Git_0.1.9_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzMzK1VjS29HUXRHbFNJeWM0N1NTcHVxT3VNelg1eDY5andtOTBPQXVkaXdyVDNvWUQ0QVQyRWhvckFSTHVpOVdlaFhTVVIwNmJwNW1ZUXZzTkdQb1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDc0NjI5CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjEwX3VuaXZlcnNhbC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEwCmZpajcwbkc0TzVHRFlXQ2ppVnlDNWNzYkNGRTZkK0pNQTYyb3QyUndFeUhvNHl2U2NQSUpFRTQ2RnNzVTd5RE42d1RJc2dDZFl3VnRNRExJT2VLQ0RBPT0K",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.10/Alpaca-for-Git_0.1.10_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzc5MGVOa2tQdDNpS3dFY01MMTl5Y1UwbyswRHVvbnoxRCswazJxbGhabHJXS092QitKbElVRmQ5UEp6TzRXRTNrTWs4VEtvTjVGNE1PNFNqdm1uRndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY2MTAxCWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS45CksrSEtCMVlRT1ZIZHZMMmVqTzl3a0gydnhYMzVXei9MaFhrU045RXowMjBYdE45TnlPMmxwV3pTRUgwa2Vlbk1vQUtvVHJHMDBLcmJyMERtRjA5MUJBPT0K",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.9/Alpaca-for-Git_0.1.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzNiUGczZ2w1QWloTzV3bG5OemZQdFVYSms4TlJydEoxWGlNQ1g4VGdiV3ZSeFpSdmhHSGxLY3YwRVN0SmhFMVVrZEo5ZGlNQk5SY0RUTSs1T29VaEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDc0NzU1CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTAKOUJqY0ZrM2V3TmVKUVFMVG9vYnYwbGFXV1laUkY5VHV0eWRwRDBRM3hpaTBWUzVqb3RQeXk2WWFseVBwZHVaaEtvNG5EMkJmYlAxc1BPVHhpSjVyQUE9PQo=",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.10/Alpaca-for-Git_0.1.10_x64-setup.exe"
     }
   }
 }
