@@ -49,7 +49,8 @@ p{margin:0}
 .hero h1{margin:0;font-size:2.6rem;line-height:1.2;font-weight:700;letter-spacing:-.025em}
 .hero .lead{margin-top:.6rem;font-size:1.25rem;font-weight:500}
 .hero .sub{margin-top:.3rem;color:var(--tx2)}
-.hero .ver{margin-top:.9rem;color:var(--tx3);font-size:.9rem}
+/* 섬 밖의 바탕에서는 더 흐린 글자(--tx3)의 대비가 3.9라 흐린 글자를 쓴다. 꼬리말도 같다. */
+.hero .ver{margin-top:.9rem;color:var(--tx2);font-size:.9rem}
 .hero .why{margin:1.2rem auto 0;max-width:44rem;color:var(--tx2)}
 
 /* 섬(카드) */
@@ -112,7 +113,7 @@ ol.steps>li>.pic{grid-column:2}
 .net p+p:not(.dim)+p{margin-top:.25rem}
 
 /* 꼬리말 */
-.ft{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;padding-top:2rem;padding-bottom:2.5rem;color:var(--tx3);font-size:.88rem}
+.ft{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;padding-top:2rem;padding-bottom:2.5rem;color:var(--tx2);font-size:.88rem}
 .ft .links{display:flex;gap:1.4rem;flex-wrap:wrap}
 .ft a{color:var(--tx2);font-weight:500}
 
