@@ -1,19 +1,19 @@
 {
-  "version": "0.1.15",
-  "notes": "모든 저장소의 최근 커밋을 날짜별로 한 화면에서 봅니다",
-  "pub_date": "2026-12-24T02:09:00Z",
+  "version": "0.1.16",
+  "notes": "팝업에서 파일을 고치고 저장할 수 있습니다(탭, 문법 색, 찾아 바꾸기, 새 파일·이름 바꾸기·휴지통). 저장소가 아닌 폴더도 추가해 열 수 있고, macOS에는 터미널이 생겼습니다.",
+  "pub_date": "2026-12-24T12:21:24Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzM2Q1lTRFIwd0tCSEk4WTdtQlA2aTNjSXBOUUNmeUUxc3BDQTZmOHErM2dYQWNJK25hOUE0UEZ5VnpwTURtV0JEQXBYaEdiYVVITS9WY0RLZUQya3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc4MDEyCWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjE1X3VuaXZlcnNhbC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE1ClZIUmQ4SHNtZVJ6UjFSUUtmdVh4aVF4TlgvSEd4cUdEVEpROEMrZlRsTlFrTjUwMUl1VysrYTNxdWlZZEJsZFhWcGlBL1dHdDU3SUFFTC93K3oxUUR3PT0K",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.15/Alpaca-for-Git_0.1.15_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDR3k0dDV6d0t2N2NpYjR4aUVzNG0yNzhYcy83TzVOZlluWUVIVkg1cmVJNHJ5VWJOcTVTQmw4WDh2MitPeHdKSjU5RUpOM1ljSFdieCs3b2tzK250T1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE0NzA0CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjE2X3VuaXZlcnNhbC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE2Cmt0MjU3NmhKRzVOZzBxN3ozbjZYK01GV2dpZ3NCYnJxbXVaMlMwQkluRm5WeVpLOTFKVnZUOHlqOStzN0xHazYrWmYzUkptK2VNQjdFaTgzWDlLekFRPT0K",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.16/Alpaca-for-Git_0.1.16_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzM2Q1lTRFIwd0tCSEk4WTdtQlA2aTNjSXBOUUNmeUUxc3BDQTZmOHErM2dYQWNJK25hOUE0UEZ5VnpwTURtV0JEQXBYaEdiYVVITS9WY0RLZUQya3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc4MDEyCWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjE1X3VuaXZlcnNhbC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE1ClZIUmQ4SHNtZVJ6UjFSUUtmdVh4aVF4TlgvSEd4cUdEVEpROEMrZlRsTlFrTjUwMUl1VysrYTNxdWlZZEJsZFhWcGlBL1dHdDU3SUFFTC93K3oxUUR3PT0K",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.15/Alpaca-for-Git_0.1.15_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDR3k0dDV6d0t2N2NpYjR4aUVzNG0yNzhYcy83TzVOZlluWUVIVkg1cmVJNHJ5VWJOcTVTQmw4WDh2MitPeHdKSjU5RUpOM1ljSFdieCs3b2tzK250T1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE0NzA0CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjE2X3VuaXZlcnNhbC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE2Cmt0MjU3NmhKRzVOZzBxN3ozbjZYK01GV2dpZ3NCYnJxbXVaMlMwQkluRm5WeVpLOTFKVnZUOHlqOStzN0xHazYrWmYzUkptK2VNQjdFaTgzWDlLekFRPT0K",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.16/Alpaca-for-Git_0.1.16_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzJMMWI0RWlhMDZnakNPcTd5dUZZWmRkeDlnWW13U09YWWFIZnpnWW03TXEycGRha09sQ2hPZXRCYmtCbkwxSG40QjdBMllCMkd6di8xRzNoUlZSUnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc4MTQwCWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTUKeDFIN0ZiN1RmTXV4aVl5MisxbjlhZEg0bUlUWGZQejVmRENXRGhKeVlMZW9KbnBONEo4NGVaMnhGbzBHc2w2ekRPN1dyR2ZGalNsb1VKaHNlY1hNQWc9PQo=",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.15/Alpaca-for-Git_0.1.15_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDR3hreDh1QVAxMVZ1Y05GS0JBQk1sbnFMNVRwVWRQRllmS0FucXpYcU1SbzdCc1NXRklDTmxxV0UwcXB6ZVdTUThJNFhMM2ZRZEMwdVRRRUwrRmN2aEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE0ODg0CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTYKSlA3cURsWFJDZ3QvRlNBbkVKOVpuWnkydlJFRUNaWVpDeW5rTFRjQ29zYlVCdldVcC9HYmZ6Wk11cTlIS21TNjhYakJDQUcvekN1TUdhTnZYK01lQmc9PQo=",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.16/Alpaca-for-Git_0.1.16_x64-setup.exe"
     }
   }
 }
