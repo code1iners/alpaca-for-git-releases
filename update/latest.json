@@ -1,19 +1,19 @@
 {
-  "version": "0.1.16",
-  "notes": "팝업에서 파일을 고치고 저장할 수 있습니다(탭, 문법 색, 찾아 바꾸기, 새 파일·이름 바꾸기·휴지통). 저장소가 아닌 폴더도 추가해 열 수 있고, macOS에는 터미널이 생겼습니다.",
-  "pub_date": "2026-12-24T12:21:24Z",
+  "version": "0.1.17",
+  "notes": "파일을 다른 폴더로 옮기거나 복제할 수 있습니다. 폴더와 git 경로는 앱 안의 창에서 고릅니다. Finder·탐색기 열기 항목은 없어졌습니다.",
+  "pub_date": "2026-12-30T13:01:05Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDR3k0dDV6d0t2N2NpYjR4aUVzNG0yNzhYcy83TzVOZlluWUVIVkg1cmVJNHJ5VWJOcTVTQmw4WDh2MitPeHdKSjU5RUpOM1ljSFdieCs3b2tzK250T1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE0NzA0CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjE2X3VuaXZlcnNhbC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE2Cmt0MjU3NmhKRzVOZzBxN3ozbjZYK01GV2dpZ3NCYnJxbXVaMlMwQkluRm5WeVpLOTFKVnZUOHlqOStzN0xHazYrWmYzUkptK2VNQjdFaTgzWDlLekFRPT0K",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.16/Alpaca-for-Git_0.1.16_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDR3hGZ2tVVlJjQXl6bUFvdmJkTmxSOHFHTUNZbmRaWEhnSGN3cnBFQnpQYWpHSGVhdU9LM1A1cW9iY1NDTS85bUFoUzdjaExIdlJyOXRiclZxNk9RcXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM1NDg0CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjE3X3VuaXZlcnNhbC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE3CitHZm9WelNXbmRrRmtPY3lCOVFLZ0UyMkxTazk4bThpb2xHa0Q0YzZHQ3BDWHpTbDc5UFkzcVFuemxGaHRZVDM2THcwMjZzZi9TNmhjK2d1MEc1ZURnPT0K",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.17/Alpaca-for-Git_0.1.17_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDR3k0dDV6d0t2N2NpYjR4aUVzNG0yNzhYcy83TzVOZlluWUVIVkg1cmVJNHJ5VWJOcTVTQmw4WDh2MitPeHdKSjU5RUpOM1ljSFdieCs3b2tzK250T1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE0NzA0CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjE2X3VuaXZlcnNhbC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE2Cmt0MjU3NmhKRzVOZzBxN3ozbjZYK01GV2dpZ3NCYnJxbXVaMlMwQkluRm5WeVpLOTFKVnZUOHlqOStzN0xHazYrWmYzUkptK2VNQjdFaTgzWDlLekFRPT0K",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.16/Alpaca-for-Git_0.1.16_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDR3hGZ2tVVlJjQXl6bUFvdmJkTmxSOHFHTUNZbmRaWEhnSGN3cnBFQnpQYWpHSGVhdU9LM1A1cW9iY1NDTS85bUFoUzdjaExIdlJyOXRiclZxNk9RcXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM1NDg0CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjE3X3VuaXZlcnNhbC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE3CitHZm9WelNXbmRrRmtPY3lCOVFLZ0UyMkxTazk4bThpb2xHa0Q0YzZHQ3BDWHpTbDc5UFkzcVFuemxGaHRZVDM2THcwMjZzZi9TNmhjK2d1MEc1ZURnPT0K",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.17/Alpaca-for-Git_0.1.17_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDR3hreDh1QVAxMVZ1Y05GS0JBQk1sbnFMNVRwVWRQRllmS0FucXpYcU1SbzdCc1NXRklDTmxxV0UwcXB6ZVdTUThJNFhMM2ZRZEMwdVRRRUwrRmN2aEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE0ODg0CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTYKSlA3cURsWFJDZ3QvRlNBbkVKOVpuWnkydlJFRUNaWVpDeW5rTFRjQ29zYlVCdldVcC9HYmZ6Wk11cTlIS21TNjhYakJDQUcvekN1TUdhTnZYK01lQmc9PQo=",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.16/Alpaca-for-Git_0.1.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDR3lWS1Noa1pRNm1KTkU2UXNjL0wyNVRMNHVRVFUyZDUwQm90ekVqUWlZNE93V3dEQngvazdjbFdhVVZoU3UyWitOQnY1amxkb2JMUnAvNXkyZXFqU0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM1NjY1CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTcKMk11d0ZlakE4NFRGYWw2b2g2SmhPQ21Ta2piM3RUTzY1R2NiR2taZ3c4ZTU2djhCczBuSTRlcjE2RHJwZE9ITzhNV1dscEd5cFBvY3paK0xmekhKQkE9PQo=",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.17/Alpaca-for-Git_0.1.17_x64-setup.exe"
     }
   }
 }
