@@ -1,19 +1,19 @@
 {
-  "version": "0.1.17",
-  "notes": "파일을 다른 폴더로 옮기거나 복제할 수 있습니다. 폴더와 git 경로는 앱 안의 창에서 고릅니다. Finder·탐색기 열기 항목은 없어졌습니다.",
-  "pub_date": "2026-12-30T13:01:05Z",
+  "version": "0.1.18",
+  "notes": "SSH로 연결한 다른 Mac의 저장소를 볼 수 있습니다. 그래프와 파일을 보고 고치며 터미널을 열 수 있습니다. 설정에서 호스트를 추가합니다.",
+  "pub_date": "2027-01-01T03:20:36Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDR3hGZ2tVVlJjQXl6bUFvdmJkTmxSOHFHTUNZbmRaWEhnSGN3cnBFQnpQYWpHSGVhdU9LM1A1cW9iY1NDTS85bUFoUzdjaExIdlJyOXRiclZxNk9RcXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM1NDg0CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjE3X3VuaXZlcnNhbC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE3CitHZm9WelNXbmRrRmtPY3lCOVFLZ0UyMkxTazk4bThpb2xHa0Q0YzZHQ3BDWHpTbDc5UFkzcVFuemxGaHRZVDM2THcwMjZzZi9TNmhjK2d1MEc1ZURnPT0K",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.17/Alpaca-for-Git_0.1.17_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzVnZGdHWXN5cHpyVFg3N05FTWYxVVlxY3dGMlhvNnhmQkZnZWpxMGpJUUQyYURSdkZmN09PWFNBNFRoMURVNlliakh2dEdHVVdKa2c5VWJkM2xTU1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzczNTAxCWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjE4X3VuaXZlcnNhbC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE4CmdBUjV4NEdMNk9jK1pxZWNES09GZlV4SlVGZ3pZNFB2Mk43WXZBOGdZTG1iSUNtbDRKdVBiREhPVnNPL2krQ3dJbFd5clE1ZnVRV3B3ZStRUkN6QkRBPT0K",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.18/Alpaca-for-Git_0.1.18_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDR3hGZ2tVVlJjQXl6bUFvdmJkTmxSOHFHTUNZbmRaWEhnSGN3cnBFQnpQYWpHSGVhdU9LM1A1cW9iY1NDTS85bUFoUzdjaExIdlJyOXRiclZxNk9RcXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM1NDg0CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjE3X3VuaXZlcnNhbC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE3CitHZm9WelNXbmRrRmtPY3lCOVFLZ0UyMkxTazk4bThpb2xHa0Q0YzZHQ3BDWHpTbDc5UFkzcVFuemxGaHRZVDM2THcwMjZzZi9TNmhjK2d1MEc1ZURnPT0K",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.17/Alpaca-for-Git_0.1.17_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRzVnZGdHWXN5cHpyVFg3N05FTWYxVVlxY3dGMlhvNnhmQkZnZWpxMGpJUUQyYURSdkZmN09PWFNBNFRoMURVNlliakh2dEdHVVdKa2c5VWJkM2xTU1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzczNTAxCWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjE4X3VuaXZlcnNhbC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE4CmdBUjV4NEdMNk9jK1pxZWNES09GZlV4SlVGZ3pZNFB2Mk43WXZBOGdZTG1iSUNtbDRKdVBiREhPVnNPL2krQ3dJbFd5clE1ZnVRV3B3ZStRUkN6QkRBPT0K",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.18/Alpaca-for-Git_0.1.18_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDR3lWS1Noa1pRNm1KTkU2UXNjL0wyNVRMNHVRVFUyZDUwQm90ekVqUWlZNE93V3dEQngvazdjbFdhVVZoU3UyWitOQnY1amxkb2JMUnAvNXkyZXFqU0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM1NjY1CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTcKMk11d0ZlakE4NFRGYWw2b2g2SmhPQ21Ta2piM3RUTzY1R2NiR2taZ3c4ZTU2djhCczBuSTRlcjE2RHJwZE9ITzhNV1dscEd5cFBvY3paK0xmekhKQkE9PQo=",
-      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.17/Alpaca-for-Git_0.1.17_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQmtMcjQzeVBDRys0Y0FDOUJNeWVzVld6KzhqWjZwOGhWUnVySXBxaVFJY0dUQVpDbW50c296aXZjNDl2NzVPL2RLVnJGNDdRd01qNWJ5VGxibnBkVkR0NDZiK3RJeGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzczNjM2CWZpbGU6QWxwYWNhLWZvci1HaXRfMC4xLjE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTgKMm9LRnM4bFZIOXk2V082Y0YvVWkzQkFMU2QxUFE1OXlVaFk3TmxpdFpiamQvZm1RcWFBa3M3RENYYUpuWFlpN09xSlZ2dlEwRVMzNStpdUx2R3FWRFE9PQo=",
+      "url": "https://github.com/code1iners/alpaca-for-git-releases/releases/download/v0.1.18/Alpaca-for-Git_0.1.18_x64-setup.exe"
     }
   }
 }
